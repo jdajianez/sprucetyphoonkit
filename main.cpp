@@ -39,18 +39,42 @@ void vector_reverse() {
     (void)rev;
 }
 
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int prime_cove();
-extern "C" void silver_harbor();
-extern "C" void bright_bridge();
-extern "C" void radiant_grove();
+extern "C" void verdant_crescent();
+extern "C" void amber_hollow();
+extern "C" void prime_willow();
+extern "C" void still_bridge();
 
 int main() {
     digit_sum();
     parity_count();
     char_frequency();
     vector_reverse();
-    silver_harbor();
-    bright_bridge();
-    radiant_grove();
+    text_contains();
+    midpoint_value();
+    verdant_crescent();
+    amber_hollow();
+    prime_willow();
+    still_bridge();
     return prime_cove();
 }
